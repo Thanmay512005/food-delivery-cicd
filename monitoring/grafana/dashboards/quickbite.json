@@ -27,7 +27,7 @@
       },
       "datasource": {
         "type": "prometheus",
-        "uid": "Prometheus"
+        "uid": "quickbite-prometheus"
       },
       "targets": [
         {
@@ -57,7 +57,7 @@
       },
       "datasource": {
         "type": "prometheus",
-        "uid": "Prometheus"
+        "uid": "quickbite-prometheus"
       },
       "targets": [
         {
@@ -87,7 +87,7 @@
       },
       "datasource": {
         "type": "prometheus",
-        "uid": "Prometheus"
+        "uid": "quickbite-prometheus"
       },
       "targets": [
         {
@@ -114,7 +114,7 @@
       },
       "datasource": {
         "type": "prometheus",
-        "uid": "Prometheus"
+        "uid": "quickbite-prometheus"
       },
       "targets": [
         {
@@ -141,7 +141,7 @@
       },
       "datasource": {
         "type": "prometheus",
-        "uid": "Prometheus"
+        "uid": "quickbite-prometheus"
       },
       "targets": [
         {
@@ -180,7 +180,7 @@
       },
       "datasource": {
         "type": "prometheus",
-        "uid": "Prometheus"
+        "uid": "quickbite-prometheus"
       },
       "targets": [
         {
@@ -221,7 +221,7 @@
       },
       "datasource": {
         "type": "prometheus",
-        "uid": "Prometheus"
+        "uid": "quickbite-prometheus"
       },
       "targets": [
         {
@@ -262,7 +262,7 @@
       },
       "datasource": {
         "type": "prometheus",
-        "uid": "Prometheus"
+        "uid": "quickbite-prometheus"
       },
       "targets": [
         {
@@ -299,7 +299,7 @@
       },
       "datasource": {
         "type": "prometheus",
-        "uid": "Prometheus"
+        "uid": "quickbite-prometheus"
       },
       "targets": [
         {
@@ -326,7 +326,7 @@
       },
       "datasource": {
         "type": "prometheus",
-        "uid": "Prometheus"
+        "uid": "quickbite-prometheus"
       },
       "targets": [
         {
@@ -353,7 +353,7 @@
       },
       "datasource": {
         "type": "prometheus",
-        "uid": "Prometheus"
+        "uid": "quickbite-prometheus"
       },
       "targets": [
         {
@@ -380,7 +380,7 @@
       },
       "datasource": {
         "type": "prometheus",
-        "uid": "Prometheus"
+        "uid": "quickbite-prometheus"
       },
       "targets": [
         {
@@ -407,7 +407,7 @@
       },
       "datasource": {
         "type": "prometheus",
-        "uid": "Prometheus"
+        "uid": "quickbite-prometheus"
       },
       "targets": [
         {
