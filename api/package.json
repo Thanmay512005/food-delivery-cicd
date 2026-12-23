@@ -1,0 +1,1 @@
+{"name":"quickbite-api","version":"2.0.0","private":true,"scripts":{"start":"node src/server.js","dev":"node --watch src/server.js","test":"node --test"},"dependencies":{"cors":"^2.8.5","express":"^4.21.0","express-rate-limit":"^7.4.0","helmet":"^8.0.0","mongoose":"^8.7.0","morgan":"^1.10.0","prom-client":"^15.1.3"}}

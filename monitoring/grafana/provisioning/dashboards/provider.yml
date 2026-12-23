@@ -1,0 +1,10 @@
+apiVersion: 1
+providers:
+  - name: QuickBite dashboards
+    orgId: 1
+    folder: QuickBite
+    type: file
+    disableDeletion: false
+    editable: true
+    options:
+      path: /var/lib/grafana/dashboards

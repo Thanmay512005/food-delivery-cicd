@@ -2,18 +2,19 @@ global:
   scrape_interval: 15s
   evaluation_interval: 15s
   external_labels:
-    monitor: 'quickbite-monitor'
+    monitor: quickbite-observability
 
 scrape_configs:
-
-  # Monitor Prometheus itself
-  - job_name: 'prometheus'
+  - job_name: prometheus
     static_configs:
-      - targets: ['localhost:9090']
+      - targets: ["prometheus:9090"]
 
-  # Monitor your Flask Food Delivery App
-  - job_name: 'quickbite_app'
+  - job_name: quickbite-api
+    metrics_path: /metrics
     static_configs:
-      - targets: ['app:5000']
-    metrics_path: '/metrics'
-    scrape_interval: 10s
+      - targets: ["api:5000"]
+
+  - job_name: quickbite-business-exporter
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["metrics:9108"]
