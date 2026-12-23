@@ -1,0 +1,4 @@
+const test=require("node:test");const assert=require("node:assert/strict");const {app}=require("../src/server");
+async function withServer(fn){const server=app.listen(0);await new Promise(r=>server.once("listening",r));try{await fn("http://127.0.0.1:"+server.address().port)}finally{await new Promise(r=>server.close(r))}}
+test("health endpoint returns service information",()=>withServer(async base=>{const r=await fetch(base+"/api/health");assert.equal(r.status,200);assert.equal((await r.json()).service,"quickbite-api")}));
+test("menu endpoint contains 20 items",()=>withServer(async base=>{const r=await fetch(base+"/api/menu");assert.equal((await r.json()).menu.length,20)}));
