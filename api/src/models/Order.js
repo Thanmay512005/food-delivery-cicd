@@ -1,0 +1,4 @@
+const mongoose=require("mongoose");
+const itemSchema=new mongoose.Schema({itemId:{type:String,required:true},name:{type:String,required:true},category:{type:String,required:true},unitPrice:{type:Number,min:0,required:true},quantity:{type:Number,min:1,required:true}},{_id:false});
+const orderSchema=new mongoose.Schema({customer:{type:String,trim:true,required:true,maxlength:60},items:{type:[itemSchema],required:true},totalAmount:{type:Number,min:0,required:true},totalQuantity:{type:Number,min:1,required:true},status:{type:String,enum:["confirmed","preparing","out_for_delivery","delivered","delayed","cancelled"],default:"confirmed"},estimatedPrepMinutes:{type:Number,required:true}},{timestamps:true});
+orderSchema.index({createdAt:-1});orderSchema.index({customer:1});module.exports=mongoose.model("Order",orderSchema);
