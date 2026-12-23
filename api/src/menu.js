@@ -1,0 +1,22 @@
+module.exports = [
+{itemId:"burger",name:"Classic Burger",price:120,category:"Fast Food",prepTime:15,emoji:"🍔"},
+{itemId:"pizza",name:"Margherita Pizza",price:250,category:"Fast Food",prepTime:25,emoji:"🍕"},
+{itemId:"pasta",name:"Creamy Pasta",price:180,category:"Italian",prepTime:20,emoji:"🍝"},
+{itemId:"salad",name:"Garden Salad",price:90,category:"Healthy",prepTime:10,emoji:"🥗"},
+{itemId:"biryani",name:"Chicken Biryani",price:200,category:"Indian",prepTime:30,emoji:"🍛"},
+{itemId:"dosa",name:"Masala Dosa",price:80,category:"Indian",prepTime:12,emoji:"🥞"},
+{itemId:"paneer",name:"Paneer Tikka",price:220,category:"Indian",prepTime:20,emoji:"🧆"},
+{itemId:"fried-rice",name:"Fried Rice",price:150,category:"Chinese",prepTime:15,emoji:"🍚"},
+{itemId:"noodles",name:"Hakka Noodles",price:130,category:"Chinese",prepTime:12,emoji:"🍜"},
+{itemId:"sandwich",name:"Grilled Sandwich",price:100,category:"Fast Food",prepTime:10,emoji:"🥪"},
+{itemId:"spring-rolls",name:"Spring Rolls",price:110,category:"Chinese",prepTime:15,emoji:"🥟"},
+{itemId:"chai",name:"Masala Chai",price:30,category:"Drinks",prepTime:5,emoji:"☕"},
+{itemId:"naan",name:"Butter Naan",price:40,category:"Indian",prepTime:10,emoji:"🫓"},
+{itemId:"dal",name:"Dal Makhani",price:160,category:"Indian",prepTime:25,emoji:"🍲"},
+{itemId:"shake",name:"Chocolate Shake",price:120,category:"Drinks",prepTime:8,emoji:"🥤"},
+{itemId:"fries",name:"French Fries",price:80,category:"Fast Food",prepTime:8,emoji:"🍟"},
+{itemId:"manchurian",name:"Veg Manchurian",price:140,category:"Chinese",prepTime:15,emoji:"🥡"},
+{itemId:"idli",name:"Idli Sambar",price:70,category:"Indian",prepTime:10,emoji:"🍘"},
+{itemId:"coffee",name:"Cold Coffee",price:100,category:"Drinks",prepTime:5,emoji:"🧋"},
+{itemId:"gulab-jamun",name:"Gulab Jamun",price:60,category:"Dessert",prepTime:5,emoji:"🍮"}
+];
